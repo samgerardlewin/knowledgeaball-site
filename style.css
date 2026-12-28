@@ -1,0 +1,21 @@
+/* The app's own colours: soft yellow, near-black ink, purple. */
+:root { color-scheme: light dark; --page: #f3de6b; --ink: #1b1430; --soft: #41375a; --line: #dfc63f; --link: #33236b; --bar: #4a3590; }
+@media (prefers-color-scheme: dark) { :root { --page: #18122a; --ink: #f0dd78; --soft: #c9be9a; --line: #372d55; --link: #c9b8ff; --bar: #5f48ae; } }
+@font-face { font-family: Archivo; src: url(Archivo.ttf); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 500 1.0625rem/1.55 Archivo, -apple-system, sans-serif; border-top: 14px solid var(--bar); }
+main { max-width: 720px; margin: 0 auto; padding: 20px 24px 64px; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin-bottom: 40px; }
+header a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; color: var(--ink); }
+.brand { font-weight: 900; font-stretch: 62%; font-size: 1.6rem; text-transform: uppercase; }
+nav { display: flex; gap: 22px; }
+a { color: var(--link); text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+h1 { font-weight: 900; font-stretch: 62%; font-size: clamp(3rem, 11vw, 5rem); line-height: .95; text-transform: uppercase; margin: 0 0 20px; }
+h2 { font-weight: 800; font-stretch: 68%; font-size: 1.8rem; line-height: 1.1; margin: 44px 0 10px; }
+h3 { font-size: 1.125rem; margin: 26px 0 4px; }
+p { margin: 0 0 14px; }
+.muted, footer { color: var(--soft); }
+.logo { display: block; width: 100%; height: auto; margin-bottom: 32px; }
+.shot { width: min(100%, 330px); height: auto; margin: 16px 8px 0 0; }
+footer { margin-top: 60px; padding-top: 20px; border-top: 2px solid var(--line); font-size: .95rem; }
