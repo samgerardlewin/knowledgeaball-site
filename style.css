@@ -17,5 +17,9 @@ h3 { font-size: 1.125rem; margin: 26px 0 4px; }
 p { margin: 0 0 14px; }
 .muted, footer { color: var(--soft); }
 .logo { display: block; width: 100%; height: auto; margin-bottom: 32px; }
-.shot { width: min(100%, 330px); height: auto; margin: 16px 8px 0 0; }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 28px 0 0; }
+.shots img { display: block; width: 100%; height: auto; border: 6px solid #0c0818; border-radius: 12% / 5.5%; }
+dl { margin: 0; }
+dt { font-weight: 800; font-stretch: 68%; font-size: 1.35rem; line-height: 1.1; padding-top: 14px; border-top: 2px solid var(--line); }
+dd { margin: 2px 0 14px; color: var(--soft); }
 footer { margin-top: 60px; padding-top: 20px; border-top: 2px solid var(--line); font-size: .95rem; }
